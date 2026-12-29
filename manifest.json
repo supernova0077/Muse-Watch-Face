@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "2.0.3",
+  "versionCode": 4,
+  "versionName": "2.0.4",
   "apkUrl": "https://raw.githubusercontent.com/supernova0077/Muse-Watch-Face/main/muse-face.apk.b64",
   "apkEncoding": "base64",
-  "validationToken": "wUVyn7bAaEceBgIi/cx23FHAbNnJvw1oW9OgAyyzM3o=:MS4wLjA=",
-  "sha256": "0763e1e7c94c4c13e9416d8fea618f9e6d58f4783f2b7c174255324821568055"
+  "validationToken": "MJwFL9g92nWaR1pHJiv6PsUomjTJbHnKHsAQ/aZAEUc=:MS4wLjA=",
+  "sha256": "c0a2782a55b5813b467291d1d82901be7fc1d3635048d7eae617ae072fd038fc"
 }
