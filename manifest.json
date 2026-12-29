@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "2.0.4",
-  "apkUrl": "https://raw.githubusercontent.com/supernova0077/Muse-Watch-Face/main/muse-face.apk.b64",
+  "versionCode": 5,
+  "versionName": "2.0.5",
+  "apkUrl": "https://raw.githubusercontent.com/supernova0077/Muse-Watch-Face/main/moco-analog.apk.b64",
   "apkEncoding": "base64",
-  "validationToken": "MJwFL9g92nWaR1pHJiv6PsUomjTJbHnKHsAQ/aZAEUc=:MS4wLjA=",
-  "sha256": "c0a2782a55b5813b467291d1d82901be7fc1d3635048d7eae617ae072fd038fc"
+  "validationToken": "f8OgZNIeE4u1BCN0kPaNFsCQidBLW8nDG2PZrWi9r8M=:MS4wLjA=",
+  "sha256": "01e3d7828958e840e1d87a5a8cfcd6025e3798641bf8dbfc6a561552d2fc2ad5"
 }
