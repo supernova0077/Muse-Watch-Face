@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "2.0.7",
+  "versionCode": 8,
+  "versionName": "2.0.8",
   "apkUrl": "https://raw.githubusercontent.com/supernova0077/Muse-Watch-Face/main/moco3.apk.b64",
   "apkEncoding": "base64",
-  "validationToken": "ULmkQ+ufqbNK8+EaHCLtXQAHTYFlhhNyJJHnzkFm2Y4=:MS4wLjA=",
-  "sha256": "d1a559f0c0af61dbfc913950eda96785916addad69fb1b8721a48d02140a9f3a"
+  "validationToken": "fpqYGXYBUsURouuyPulnf+z0hUp3OYpPE8+rGNZRORA=:MS4wLjA=",
+  "sha256": "df31f97d55b7e4ad0c1bd41cb9910c3a823833411b51fda521cd1dcce41c4f3a"
 }
