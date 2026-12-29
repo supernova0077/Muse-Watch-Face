@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "2.0.6",
-  "apkUrl": "https://raw.githubusercontent.com/supernova0077/Muse-Watch-Face/main/moco2.apk.b64",
+  "versionCode": 7,
+  "versionName": "2.0.7",
+  "apkUrl": "https://raw.githubusercontent.com/supernova0077/Muse-Watch-Face/main/moco3.apk.b64",
   "apkEncoding": "base64",
-  "validationToken": "zrXEUA61vhHkeaJFaveb4MnjDWtoH90sWtOSk4wC1r8=:MS4wLjA=",
-  "sha256": "2ff7d6a91d256a3b99478e23da8ee5d29439fc12f9c35907782d5e37a472fd70"
+  "validationToken": "ULmkQ+ufqbNK8+EaHCLtXQAHTYFlhhNyJJHnzkFm2Y4=:MS4wLjA=",
+  "sha256": "d1a559f0c0af61dbfc913950eda96785916addad69fb1b8721a48d02140a9f3a"
 }
